@@ -22,7 +22,7 @@
         default_layer {
             display-name = "Base";
             bindings = <
-&none           &ohs_1  &ohs_2        &ohs_3            &ohs_4  &ohs_5  &none                                                                                &mo 6         &ohs_6  &ohs_7  &ohs_8      &ohs_9    &ohs_0     &none
+&none           &ohs_1  &ohs_2        &ohs_3            &ohs_4  &ohs_5  &mo 6                                                                                &mo 6         &ohs_6  &ohs_7  &ohs_8      &ohs_9    &ohs_0     &none
 &kp TAB         &ohs_q  &ohs_w        &ohs_e            &ohs_r  &ohs_t  &kp LG(LA(D))                                                                        &kp C_MUTE    &ohs_y  &ohs_u  &ohs_i      &ohs_o    &ohs_p     &ohs_bslh
 &kp ESCAPE      &ohs_a  &ohs_s        &ohs_d            &ohs_f  &ohs_g  &kp C_VOL_DN   &kp LEFT_CONTROL  &none             &none          &kp RIGHT_COMMAND  &kp C_VOL_UP  &ohs_h  &ohs_j  &ohs_k      &ohs_l    &ohs_semi  &ohs_sqt
 &kp LEFT_SHIFT  &ohs_z  &ohs_x        &ohs_c            &ohs_v  &ohs_b                                   &kp LEFT_ALT      &kp RIGHT_ALT                                   &ohs_n  &ohs_m  &ohs_comma  &ohs_dot  &ohs_fslh  &kp RIGHT_SHIFT
@@ -53,21 +53,21 @@
 
         cmd_numbers {
             bindings = <
-&trans  &trans            &trans            &trans            &trans            &trans            &trans                                      &trans  &trans     &trans     &trans     &trans     &trans     &trans
-&trans  &trans            &trans            &trans            &trans            &trans            &trans                                      &trans  &trans     &trans     &trans     &trans     &trans     &trans
-&trans  &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp LG(NUMBER_5)  &trans  &trans  &trans      &trans  &trans  &trans  &trans     &trans     &trans     &trans     &trans     &trans
-&trans  &kp LG(NUMBER_6)  &kp LG(NUMBER_7)  &kp LG(NUMBER_8)  &kp LG(NUMBER_9)  &kp LG(NUMBER_0)                  &trans      &trans                  &trans     &trans     &trans     &trans     &trans     &trans
-&trans  &trans            &trans            &trans            &trans                              &trans  &trans  &trans      &trans  &trans  &trans             &trans     &trans     &trans     &trans     &trans
+&trans  &trans            &trans            &trans            &trans            &trans            &trans                                      &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans            &trans            &trans            &trans            &trans            &trans                                      &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp LG(NUMBER_5)  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp LG(NUMBER_6)  &kp LG(NUMBER_7)  &kp LG(NUMBER_8)  &kp LG(NUMBER_9)  &kp LG(NUMBER_0)                  &trans      &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans            &trans            &trans            &trans                              &trans  &trans  &trans      &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         numbers {
             bindings = <
-&trans  &trans            &trans            &trans            &trans            &trans            &trans                                      &trans  &trans     &trans     &trans     &trans     &trans     &trans
-&trans  &trans            &trans            &trans            &trans            &trans            &trans                                      &trans  &trans     &trans     &trans     &trans     &trans     &trans
-&trans  &trans            &trans            &trans            &trans            &trans            &trans  &trans  &trans      &trans  &trans  &trans  &ohs_num1  &ohs_num2  &ohs_num3  &ohs_num4  &ohs_num5  &trans
-&trans  &trans            &trans            &trans            &trans            &trans                            &trans      &trans                  &ohs_num6  &ohs_num7  &ohs_num8  &ohs_num9  &ohs_num0  &trans
-&trans  &trans            &trans            &trans            &trans                              &trans  &trans  &trans      &trans  &trans  &trans             &trans     &trans     &trans     &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans                                      &trans  &trans     &trans     &trans     &trans     &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans                                      &trans  &trans     &trans     &trans     &trans     &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &ohs_num1  &ohs_num2  &ohs_num3  &ohs_num4  &ohs_num5  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans      &trans                  &ohs_num6  &ohs_num7  &ohs_num8  &ohs_num9  &ohs_num0  &trans
+&trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans      &trans  &trans  &trans             &trans     &trans     &trans     &trans     &trans
             >;
         };
 
